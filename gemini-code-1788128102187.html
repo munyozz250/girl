@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ff9a9e, #fecfef, #fad0c4);
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+
+  .card {
+    width: 92%;
+    max-width: 420px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    background: #fff;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  #pressButton {
+    background: #ff5f7e;
+    color: #fff;
+    border: none;
+    padding: 18px 36px;
+    font-size: 1.3rem;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(255,95,126,0.4);
+    animation: pulse 1.8s infinite;
+  }
+
+  @keyframes pulse {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.08); }
+    100% { transform: scale(1); }
+  }
+
+  #reveal {
+    display: none;
+  }
+
+  #reveal img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin-top: 10px;
+    display: block;
+  }
+
+  #reveal p {
+    margin-top: 16px;
+    font-size: 1.4rem;
+    color: #ff5f7e;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <div id="start">
+      <button id="pressButton">Amhle, press here 💕</button>
+    </div>
+    <div id="reveal">
+      <img src="for-you.png" alt="For you mahhh prettyyy girllll">
+      <p>For you ❤️</p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('pressButton').addEventListener('click', () => {
+      document.getElementById('start').style.display = 'none';
+      document.getElementById('reveal').style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>
